@@ -24,13 +24,21 @@
     users: {
       1: {
         id: 1,
+        firstName: "Javier",
+        surname: "Ortiz",
         email: "user1@user.com",
+        birthday: "1989-3-3",
+        gender: "male",
         authoredCommentsIds: [1, 2],
         profile_img_url: 'profile_pics/user1'
       },
       2: {
         id: 2,
+        firstName: "Mauricio",
+        surname: "Lopez",
         email: "user2@user.com",
+        birthday: "1989-3-3",
+        gender: "male",
         authoredCommentsIds: [3],
         profile_img_url: 'profile_pics/user2'
       }
